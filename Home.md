@@ -8,10 +8,12 @@
 
 ## Initial Setup
 
-This video is important so that you may adequately prepare your environment to simulate the threats. You will need an instance of Caldera and a Windows machine to follow the video below.
+These videos are important so that you may adequately prepare your environment to simulate the threats. You will need an instance of Caldera and a Windows machine to follow the videos below.
+
+[Initial Setup Video 1](https://drive.google.com/file/d/1uWXHPrkswHCvUPSEQGWue5ZTydiy2rix/view?usp=sharing)
 
 
-
+[Initial Setup Video 2](https://drive.google.com/file/d/1FpJUPIn6I0kNseMU9iHPtd7tgVZalDWR/view?usp=sharing)
 
 ## Building the Adversary Profile
 
