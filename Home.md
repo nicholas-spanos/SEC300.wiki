@@ -17,9 +17,12 @@ These videos are important so that you may adequately prepare your environment t
 
 ## Building the Adversary Profile
 
-This video will guide you through building the adversary profile in Caldera based on the information provided in the threat reports.
+This video will guide you through building the adversary profile in Caldera based on the information provided in the threat reports and running the operation.
+
+
+[Adversary Profile Video](https://drive.google.com/file/d/1ayoC7S1moz1q2qh2bFb8sl9D6u4jKYVf/view?usp=sharing)
 
 
 ## Results of the Operation
 
-This video will guide you through understanding your operation.
+This video will guide you through understanding your operation results.
