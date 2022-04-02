@@ -1,8 +1,10 @@
 # Thrip Group Emulation Guide
 
 ## Threat Reports
-https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/thrip-hits-satellite-telecoms-defense-targets
-https://www.fortinet.com/blog/threat-research/thrip-atp-attack-update
+
+ - https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/thrip-hits-satellite-telecoms-defense-targets
+
+ - https://www.fortinet.com/blog/threat-research/thrip-atp-attack-update
 
 ## Initial Setup
 
