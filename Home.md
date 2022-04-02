@@ -26,3 +26,5 @@ This video will guide you through building the adversary profile in Caldera base
 ## Results of the Operation
 
 This video will guide you through understanding your operation results.
+
+[Operation Results Video](https://drive.google.com/file/d/1WEor9eBLJ35IwbsCt_9p7MVzFsuILnTw/view?usp=sharing)
